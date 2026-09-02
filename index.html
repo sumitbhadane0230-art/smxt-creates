@@ -1,0 +1,2305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMXT CREATES | Cinematic Videography & Editing</title>
+
+    <meta
+        name="description"
+        content="SMXT CREATES - Cinematic Videography, Video Editing, Reels, Events and Promotional Content."
+    >
+
+    <style>
+
+        /* =========================================================
+           RESET
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #030405;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        /* =========================================================
+           FIXED IMAGE AREA
+        ========================================================= */
+
+        .fixed-image {
+
+            position: fixed;
+
+            top: 7vh;
+            right: 3%;
+
+            width: 43vw;
+            height: 87vh;
+
+            display: flex;
+
+            justify-content: center;
+            align-items: flex-end;
+
+            z-index: 2;
+
+            pointer-events: none;
+
+            overflow: hidden;
+        }
+
+
+        /* =========================================================
+           ANIMATED BLUE GLOW
+        ========================================================= */
+
+        .fixed-image::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 460px;
+            height: 460px;
+
+            right: 7%;
+            top: 23%;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(37, 140, 255, 0.30) 0%,
+                    rgba(37, 140, 255, 0.12) 35%,
+                    transparent 70%
+                );
+
+            filter: blur(35px);
+
+            animation: cinematicGlow 6s ease-in-out infinite alternate;
+        }
+
+
+        /* =========================================================
+           SECOND MOVING GLOW
+        ========================================================= */
+
+        .fixed-image::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+            height: 300px;
+
+            right: 23%;
+            top: 40%;
+
+            border-radius: 50%;
+
+            background: rgba(0, 95, 255, 0.14);
+
+            filter: blur(70px);
+
+            animation: floatingGlow 8s ease-in-out infinite;
+        }
+
+
+        /* =========================================================
+           GLOW ANIMATION
+        ========================================================= */
+
+        @keyframes cinematicGlow {
+
+            0% {
+                transform: scale(0.90) translate(0, 0);
+                opacity: 0.50;
+            }
+
+            50% {
+                transform: scale(1.08) translate(-20px, 15px);
+                opacity: 0.85;
+            }
+
+            100% {
+                transform: scale(1.16) translate(15px, -15px);
+                opacity: 0.60;
+            }
+        }
+
+
+        @keyframes floatingGlow {
+
+            0% {
+                transform: translate(0, 0);
+                opacity: 0.30;
+            }
+
+            50% {
+                transform: translate(-35px, 25px);
+                opacity: 0.65;
+            }
+
+            100% {
+                transform: translate(20px, -25px);
+                opacity: 0.30;
+            }
+        }
+
+
+        /* =========================================================
+           ROTATING CINEMATIC RING
+        ========================================================= */
+
+        .cinematic-ring {
+
+            position: absolute;
+
+            width: 400px;
+            height: 400px;
+
+            right: 10%;
+            top: 26%;
+
+            border: 1px solid rgba(37, 140, 255, 0.16);
+
+            border-radius: 50%;
+
+            animation: rotateRing 18s linear infinite;
+        }
+
+
+        .cinematic-ring::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 8px;
+            height: 8px;
+
+            top: -4px;
+            left: 50%;
+
+            border-radius: 50%;
+
+            background: #258cff;
+
+            box-shadow:
+                0 0 15px #258cff,
+                0 0 30px rgba(37, 140, 255, 0.7);
+        }
+
+
+        .cinematic-ring::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 5px;
+            height: 5px;
+
+            bottom: 18%;
+            left: 7%;
+
+            border-radius: 50%;
+
+            background: #ffffff;
+
+            box-shadow:
+                0 0 10px #ffffff,
+                0 0 20px rgba(37, 140, 255, 0.8);
+        }
+
+
+        @keyframes rotateRing {
+
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+
+        /* =========================================================
+           PARTICLES
+        ========================================================= */
+
+        .particles {
+
+            position: absolute;
+
+            inset: 0;
+
+            z-index: 1;
+
+            overflow: hidden;
+        }
+
+
+        .particle {
+
+            position: absolute;
+
+            width: 3px;
+            height: 3px;
+
+            border-radius: 50%;
+
+            background: rgba(37, 140, 255, 0.65);
+
+            box-shadow:
+                0 0 8px rgba(37, 140, 255, 0.8);
+
+            animation: particleFloat linear infinite;
+        }
+
+
+        .particle:nth-child(1) {
+            left: 15%;
+            top: 20%;
+            animation-duration: 8s;
+        }
+
+        .particle:nth-child(2) {
+            left: 32%;
+            top: 65%;
+            animation-duration: 11s;
+        }
+
+        .particle:nth-child(3) {
+            left: 55%;
+            top: 25%;
+            animation-duration: 9s;
+        }
+
+        .particle:nth-child(4) {
+            left: 72%;
+            top: 70%;
+            animation-duration: 13s;
+        }
+
+        .particle:nth-child(5) {
+            left: 82%;
+            top: 35%;
+            animation-duration: 10s;
+        }
+
+        .particle:nth-child(6) {
+            left: 40%;
+            top: 82%;
+            animation-duration: 12s;
+        }
+
+        .particle:nth-child(7) {
+            left: 90%;
+            top: 55%;
+            animation-duration: 9s;
+        }
+
+        .particle:nth-child(8) {
+            left: 60%;
+            top: 88%;
+            animation-duration: 14s;
+        }
+
+
+        @keyframes particleFloat {
+
+            0% {
+                transform: translateY(25px);
+                opacity: 0;
+            }
+
+            25% {
+                opacity: 0.8;
+            }
+
+            50% {
+                transform: translateY(-30px) translateX(15px);
+                opacity: 1;
+            }
+
+            75% {
+                opacity: 0.5;
+            }
+
+            100% {
+                transform: translateY(-70px) translateX(-10px);
+                opacity: 0;
+            }
+        }
+
+
+        /* =========================================================
+           IMAGE
+        ========================================================= */
+
+        .fixed-image img {
+
+            position: relative;
+
+            z-index: 5;
+
+            width: 82%;
+            height: 82%;
+
+            object-fit: contain;
+
+            object-position: center bottom;
+
+            filter:
+                drop-shadow(0 25px 45px rgba(0, 0, 0, 0.75))
+                drop-shadow(0 0 35px rgba(37, 140, 255, 0.12));
+
+            -webkit-mask-image: linear-gradient(
+                to bottom,
+                #000 0%,
+                #000 70%,
+                rgba(0,0,0,0.96) 79%,
+                rgba(0,0,0,0.70) 87%,
+                rgba(0,0,0,0.35) 94%,
+                transparent 100%
+            );
+
+            mask-image: linear-gradient(
+                to bottom,
+                #000 0%,
+                #000 70%,
+                rgba(0,0,0,0.96) 79%,
+                rgba(0,0,0,0.70) 87%,
+                rgba(0,0,0,0.35) 94%,
+                transparent 100%
+            );
+
+            animation: imageFloat 5s ease-in-out infinite;
+        }
+
+
+        @keyframes imageFloat {
+
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+
+        /* =========================================================
+           NAVBAR
+        ========================================================= */
+
+        .navbar {
+
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            padding: 24px 5.3%;
+
+            display: flex;
+
+            justify-content: space-between;
+            align-items: center;
+
+            z-index: 50;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(3,4,5,0.95),
+                    rgba(3,4,5,0)
+                );
+        }
+
+
+        .logo {
+
+            font-size: 21px;
+
+            font-weight: 900;
+
+            letter-spacing: 1.5px;
+        }
+
+
+        .logo-white {
+            color: #ffffff;
+        }
+
+
+        .logo-blue {
+            color: #258cff;
+        }
+
+
+        .nav-links {
+
+            display: flex;
+
+            gap: 35px;
+        }
+
+
+        .nav-links a {
+
+            position: relative;
+
+            color: #ffffff;
+
+            font-size: 13px;
+
+            transition: 0.3s ease;
+        }
+
+
+        .nav-links a::after {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: -8px;
+
+            width: 0;
+            height: 2px;
+
+            background: #258cff;
+
+            transition: 0.3s ease;
+        }
+
+
+        .nav-links a:hover {
+
+            color: #258cff;
+        }
+
+
+        .nav-links a:hover::after {
+
+            width: 100%;
+        }
+
+
+        /* =========================================================
+           MAIN CONTENT
+        ========================================================= */
+
+        .content {
+
+            position: relative;
+
+            z-index: 10;
+
+            width: 55%;
+
+            margin-left: 5.3%;
+        }
+
+
+        /* =========================================================
+           ALL SECTIONS
+        ========================================================= */
+
+        .section {
+
+            min-height: 100vh;
+
+            padding: 150px 5% 110px 0;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+
+        /* =========================================================
+           HOME
+        ========================================================= */
+
+        #home {
+
+            padding-top: 130px;
+        }
+
+
+        .eyebrow {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 14px;
+
+            color: #258cff;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            letter-spacing: 5px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .eyebrow-line {
+
+            width: 65px;
+
+            height: 1px;
+
+            background: #258cff;
+        }
+
+
+        .main-title {
+
+            font-size: clamp(75px, 9vw, 140px);
+
+            line-height: 0.82;
+
+            letter-spacing: -7px;
+
+            font-weight: 900;
+        }
+
+
+        .main-title .white {
+
+            display: block;
+
+            color: #ffffff;
+        }
+
+
+        .main-title .blue {
+
+            display: block;
+
+            color: #258cff;
+        }
+
+
+        .tagline {
+
+            margin-top: 38px;
+
+            font-size: clamp(25px, 2.5vw, 35px);
+
+            line-height: 1.18;
+
+            font-weight: 500;
+        }
+
+
+        .description {
+
+            max-width: 570px;
+
+            margin-top: 20px;
+
+            color: #999da3;
+
+            font-size: 15px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================================================
+           BUTTONS
+        ========================================================= */
+
+        .buttons {
+
+            display: flex;
+
+            gap: 14px;
+
+            margin-top: 35px;
+        }
+
+
+        .btn {
+
+            padding: 15px 24px;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            border: 1px solid transparent;
+
+            transition: 0.3s ease;
+        }
+
+
+        .btn-primary {
+
+            background: #258cff;
+
+            color: #ffffff;
+        }
+
+
+        .btn-primary:hover {
+
+            background: #1478df;
+
+            transform: translateY(-3px);
+        }
+
+
+        .btn-secondary {
+
+            border-color: #363a40;
+
+            color: #ffffff;
+        }
+
+
+        .btn-secondary:hover {
+
+            border-color: #258cff;
+
+            color: #258cff;
+
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================================================
+           SECTION TITLES
+        ========================================================= */
+
+        .section-label {
+
+            color: #258cff;
+
+            font-size: 12px;
+
+            letter-spacing: 4px;
+
+            font-weight: 700;
+
+            margin-bottom: 18px;
+        }
+
+
+        .section-title {
+
+            font-size: clamp(45px, 6vw, 80px);
+
+            line-height: 0.95;
+
+            letter-spacing: -3px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .section-title span {
+
+            color: #258cff;
+        }
+
+
+        .section-text {
+
+            max-width: 650px;
+
+            color: #9a9da2;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =========================================================
+           ABOUT
+        ========================================================= */
+
+        .about-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 15px;
+
+            max-width: 650px;
+
+            margin-top: 40px;
+        }
+
+
+        .about-card {
+
+            padding: 25px;
+
+            background: rgba(255,255,255,0.025);
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            transition: 0.3s ease;
+        }
+
+
+        .about-card:hover {
+
+            border-color: rgba(37,140,255,0.5);
+
+            transform: translateY(-4px);
+        }
+
+
+        .about-card h3 {
+
+            font-size: 16px;
+
+            margin-bottom: 10px;
+        }
+
+
+        .about-card p {
+
+            color: #858990;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+        }
+
+
+        /* =========================================================
+           MY PROJECTS
+        ========================================================= */
+
+        .work-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 16px;
+
+            max-width: 700px;
+
+            margin-top: 40px;
+        }
+
+
+        .work-card {
+
+            position: relative;
+
+            min-height: 190px;
+
+            padding: 22px;
+
+            display: flex;
+
+            align-items: flex-end;
+
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #111419,
+                    #050608
+                );
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            transition: 0.35s ease;
+
+            cursor: pointer;
+        }
+
+
+        .work-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+            height: 180px;
+
+            top: -70px;
+            right: -70px;
+
+            border-radius: 50%;
+
+            background: rgba(37,140,255,0.10);
+
+            filter: blur(20px);
+
+            transition: 0.4s ease;
+        }
+
+
+        .work-card::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    transparent 35%,
+                    rgba(37,140,255,0.08),
+                    transparent 65%
+                );
+
+            transform: translateX(-100%);
+
+            transition: 0.6s ease;
+        }
+
+
+        .work-card:hover {
+
+            transform: translateY(-7px);
+
+            border-color: rgba(37,140,255,0.65);
+
+            box-shadow:
+                0 15px 40px rgba(0,0,0,0.35),
+                0 0 25px rgba(37,140,255,0.08);
+        }
+
+
+        .work-card:hover::before {
+
+            transform: scale(1.3);
+
+            background: rgba(37,140,255,0.16);
+        }
+
+
+        .work-card:hover::after {
+
+            transform: translateX(100%);
+        }
+
+
+        .work-content {
+
+            position: relative;
+
+            z-index: 5;
+
+            width: 100%;
+        }
+
+
+        .work-number {
+
+            position: absolute;
+
+            top: 18px;
+            right: 20px;
+
+            color: #258cff;
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+
+            z-index: 5;
+        }
+
+
+        .work-card h3 {
+
+            font-size: 18px;
+
+            margin-bottom: 6px;
+        }
+
+
+        .work-card p {
+
+            color: #777b82;
+
+            font-size: 12px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .view-reel {
+
+            display: inline-block;
+
+            color: #258cff;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+
+            transition: 0.3s ease;
+        }
+
+
+        .work-card:hover .view-reel {
+
+            transform: translateX(7px);
+
+            color: #ffffff;
+        }
+
+
+        /* =========================================================
+           SERVICES
+        ========================================================= */
+
+        .services-list {
+
+            max-width: 700px;
+
+            margin-top: 35px;
+        }
+
+
+        .service {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 24px 0;
+
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+
+            transition: 0.3s ease;
+        }
+
+
+        .service:hover {
+
+            padding-left: 10px;
+
+            border-color: rgba(37,140,255,0.35);
+        }
+
+
+        .service-name {
+
+            font-size: 18px;
+
+            font-weight: 600;
+        }
+
+
+        .service-number {
+
+            color: #258cff;
+
+            font-size: 12px;
+
+            letter-spacing: 2px;
+        }
+
+
+        /* =========================================================
+           PRICING
+        ========================================================= */
+
+        .pricing-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 16px;
+
+            max-width: 700px;
+
+            margin-top: 40px;
+        }
+
+
+        .price-card {
+
+            padding: 32px;
+
+            background: rgba(255,255,255,0.025);
+
+            border: 1px solid rgba(255,255,255,0.09);
+
+            transition: 0.3s ease;
+        }
+
+
+        .price-card:hover {
+
+            transform: translateY(-5px);
+
+            border-color: rgba(37,140,255,0.45);
+        }
+
+
+        .price-card.featured {
+
+            border-color: #258cff;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(37,140,255,0.12),
+                    rgba(255,255,255,0.02)
+                );
+        }
+
+
+        .price-card h3 {
+
+            color: #b5b8bd;
+
+            font-size: 13px;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .price {
+
+            font-size: 50px;
+
+            font-weight: 800;
+
+            letter-spacing: -2px;
+        }
+
+
+        .per {
+
+            color: #777b82;
+
+            font-size: 12px;
+
+            margin-top: 4px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .price-card ul {
+
+            list-style: none;
+        }
+
+
+        .price-card li {
+
+            color: #999da3;
+
+            font-size: 13px;
+
+            padding: 8px 0;
+        }
+
+
+        .price-card li::before {
+
+            content: "✓";
+
+            color: #258cff;
+
+            margin-right: 10px;
+        }
+
+
+        /* =========================================================
+           CONTACT
+        ========================================================= */
+
+        .contact-box {
+
+            max-width: 700px;
+
+            margin-top: 40px;
+
+            padding: 35px;
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            background:
+                radial-gradient(
+                    circle at 100% 0%,
+                    rgba(37,140,255,0.13),
+                    transparent 40%
+                );
+        }
+
+
+        .contact-box h3 {
+
+            font-size: 28px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .contact-box p {
+
+            color: #858990;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            margin-bottom: 25px;
+        }
+
+
+        .instagram-link {
+
+            color: #258cff;
+
+            font-size: 15px;
+
+            font-weight: 700;
+        }
+
+
+        .instagram-link:hover {
+
+            text-decoration: underline;
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+
+            margin-left: 55%;
+
+            padding: 35px 5.3%;
+
+            color: #666b72;
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+
+            border-top: 1px solid rgba(255,255,255,0.07);
+        }
+
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 850px) {
+
+            .navbar {
+
+                padding: 22px 6%;
+            }
+
+
+            .nav-links {
+
+                display: none;
+            }
+
+
+            .fixed-image {
+
+                position: absolute;
+
+                top: 23vh;
+
+                right: -22%;
+
+                width: 100%;
+
+                height: 60vh;
+
+                opacity: 0.28;
+
+                z-index: 1;
+            }
+
+
+            .cinematic-ring {
+
+                width: 300px;
+                height: 300px;
+
+                right: 15%;
+            }
+
+
+            .content {
+
+                width: 100%;
+
+                margin-left: 0;
+
+                z-index: 10;
+            }
+
+
+            .section {
+
+                min-height: auto;
+
+                padding: 130px 6% 100px;
+            }
+
+
+            #home {
+
+                min-height: 100vh;
+            }
+
+
+            .main-title {
+
+                font-size: clamp(65px, 17vw, 100px);
+
+                letter-spacing: -5px;
+            }
+
+
+            .about-grid,
+            .work-grid,
+            .pricing-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            footer {
+
+                margin-left: 0;
+
+                padding: 30px 6%;
+            }
+        }
+
+
+        /* =========================================================
+           SMALL MOBILE
+        ========================================================= */
+
+        @media (max-width: 450px) {
+
+            .main-title {
+
+                font-size: 60px;
+
+                letter-spacing: -4px;
+            }
+
+
+            .tagline {
+
+                font-size: 23px;
+            }
+
+
+            .description {
+
+                font-size: 13px;
+            }
+
+
+            .buttons {
+
+                flex-direction: column;
+
+                width: 150px;
+            }
+
+
+            .btn {
+
+                width: 150px;
+
+                text-align: center;
+            }
+
+
+            .service-name {
+
+                font-size: 15px;
+            }
+
+
+            .price {
+
+                font-size: 43px;
+            }
+
+
+            .fixed-image {
+
+                right: -30%;
+
+                width: 110%;
+
+                opacity: 0.22;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         FIXED IMAGE + CINEMATIC ANIMATION
+    ========================================================= -->
+
+    <div class="fixed-image">
+
+        <div class="cinematic-ring"></div>
+
+
+        <div class="particles">
+
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+
+        </div>
+
+
+        <img
+            src="myimage1.png"
+            alt="SMXT CREATES"
+        >
+
+    </div>
+
+
+
+    <!-- =========================================================
+         NAVBAR
+    ========================================================= -->
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+
+            <span class="logo-white">SMXT</span><span class="logo-blue">CREATES</span>
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="#home">HOME</a>
+
+            <a href="#about">ABOUT</a>
+
+            <a href="#work">WORK</a>
+
+            <a href="#services">SERVICES</a>
+
+            <a href="#pricing">PRICING</a>
+
+            <a href="#contact">CONTACT</a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================================================
+         MAIN SCROLLING CONTENT
+    ========================================================= -->
+
+    <main class="content">
+
+
+        <!-- =====================================================
+             HOME
+        ===================================================== -->
+
+        <section class="section" id="home">
+
+            <div class="eyebrow">
+
+                <span>CINEMATIC VIDEOGRAPHY & EDITING</span>
+
+                <span class="eyebrow-line"></span>
+
+            </div>
+
+
+            <h1 class="main-title">
+
+                <span class="white">SMXT</span>
+
+                <span class="blue">CREATES</span>
+
+            </h1>
+
+
+            <div class="tagline">
+
+                WE SHOOT.<br>
+
+                WE EDIT.<br>
+
+                YOU CREATE.
+
+            </div>
+
+
+            <p class="description">
+
+                Turning everyday moments into engaging visual stories
+                through videography and creative editing.
+
+            </p>
+
+
+            <div class="buttons">
+
+                <a href="#work" class="btn btn-primary">
+
+                    VIEW MY WORK
+
+                </a>
+
+
+                <a href="#contact" class="btn btn-secondary">
+
+                    LET'S CREATE
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             ABOUT
+        ===================================================== -->
+
+        <section class="section" id="about">
+
+            <div class="section-label">
+
+                01 — ABOUT
+
+            </div>
+
+
+            <h2 class="section-title">
+
+                CREATING<br>
+
+                <span>VISUAL STORIES.</span>
+
+            </h2>
+
+
+            <p class="section-text">
+
+                SMXT CREATES is a growing creative platform focused
+                on videography and video editing. The idea is simple —
+                capture moments, edit them creatively and turn them
+                into content people enjoy watching.
+
+            </p>
+
+
+            <div class="about-grid">
+
+
+                <div class="about-card">
+
+                    <h3>Creative Approach</h3>
+
+                    <p>
+
+                        Focused on framing, movement, composition
+                        and finding interesting moments during every shoot.
+
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <h3>Visual Editing</h3>
+
+                    <p>
+
+                        Clean cuts, music sync, transitions and
+                        color adjustments to create engaging content.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             MY PROJECTS
+        ===================================================== -->
+
+        <section class="section" id="work">
+
+            <div class="section-label">
+
+                02 — MY PROJECTS
+
+            </div>
+
+
+            <h2 class="section-title">
+
+                MY<br>
+
+                <span>WORK.</span>
+
+            </h2>
+
+
+            <p class="section-text">
+
+                Explore some of my cinematic reels and short-form
+                visual projects created through SMXT CREATES.
+
+            </p>
+
+
+            <div class="work-grid">
+
+
+                <!-- PROJECT 01 -->
+
+                <a
+                    href="https://www.instagram.com/reel/DRpBIcwDJGa/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card"
+                >
+
+                    <div class="work-number">
+
+                        01
+
+                    </div>
+
+
+                    <div class="work-content">
+
+                        <h3>Cinematic Reel</h3>
+
+                        <p>
+
+                            Short-form visual content
+
+                        </p>
+
+                        <span class="view-reel">
+
+                            VIEW REEL →
+
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- PROJECT 02 -->
+
+                <a
+                    href="https://www.instagram.com/reel/Dcu7ArNsi8v/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card"
+                >
+
+                    <div class="work-number">
+
+                        02
+
+                    </div>
+
+
+                    <div class="work-content">
+
+                        <h3>Cinematic Reel</h3>
+
+                        <p>
+
+                            Creative visual content
+
+                        </p>
+
+                        <span class="view-reel">
+
+                            VIEW REEL →
+
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- PROJECT 03 -->
+
+                <a
+                    href="https://www.instagram.com/reel/Dci2o_mskSB/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card"
+                >
+
+                    <div class="work-number">
+
+                        03
+
+                    </div>
+
+
+                    <div class="work-content">
+
+                        <h3>Cinematic Reel</h3>
+
+                        <p>
+
+                            Creative short-form video
+
+                        </p>
+
+                        <span class="view-reel">
+
+                            VIEW REEL →
+
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- PROJECT 04 -->
+
+                <a
+                    href="https://www.instagram.com/reel/DcaY40Ozi7c/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card"
+                >
+
+                    <div class="work-number">
+
+                        04
+
+                    </div>
+
+
+                    <div class="work-content">
+
+                        <h3>Cinematic Reel</h3>
+
+                        <p>
+
+                            Visual storytelling project
+
+                        </p>
+
+                        <span class="view-reel">
+
+                            VIEW REEL →
+
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- PROJECT 05 -->
+
+                <a
+                    href="https://www.instagram.com/reel/DcZLUfwsiiE/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card"
+                >
+
+                    <div class="work-number">
+
+                        05
+
+                    </div>
+
+
+                    <div class="work-content">
+
+                        <h3>Cinematic Reel</h3>
+
+                        <p>
+
+                            Short-form creative video
+
+                        </p>
+
+                        <span class="view-reel">
+
+                            VIEW REEL →
+
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             SERVICES
+        ===================================================== -->
+
+        <section class="section" id="services">
+
+            <div class="section-label">
+
+                03 — SERVICES
+
+            </div>
+
+
+            <h2 class="section-title">
+
+                WHAT I<br>
+
+                <span>DO.</span>
+
+            </h2>
+
+
+            <div class="services-list">
+
+
+                <div class="service">
+
+                    <div class="service-name">
+
+                        Professional Videography
+
+                    </div>
+
+                    <div class="service-number">
+
+                        01
+
+                    </div>
+
+                </div>
+
+
+                <div class="service">
+
+                    <div class="service-name">
+
+                        Cinematic Video Editing
+
+                    </div>
+
+                    <div class="service-number">
+
+                        02
+
+                    </div>
+
+                </div>
+
+
+                <div class="service">
+
+                    <div class="service-name">
+
+                        Instagram Reels
+
+                    </div>
+
+                    <div class="service-number">
+
+                        03
+
+                    </div>
+
+                </div>
+
+
+                <div class="service">
+
+                    <div class="service-name">
+
+                        Event Coverage
+
+                    </div>
+
+                    <div class="service-number">
+
+                        04
+
+                    </div>
+
+                </div>
+
+
+                <div class="service">
+
+                    <div class="service-name">
+
+                        Promotional Content
+
+                    </div>
+
+                    <div class="service-number">
+
+                        05
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PRICING
+        ===================================================== -->
+
+        <section class="section" id="pricing">
+
+            <div class="section-label">
+
+                04 — PRICING
+
+            </div>
+
+
+            <h2 class="section-title">
+
+                SIMPLE<br>
+
+                <span>PRICING.</span>
+
+            </h2>
+
+
+            <p class="section-text">
+
+                Straightforward packages for short-form video content.
+
+            </p>
+
+
+            <div class="pricing-grid">
+
+
+                <div class="price-card">
+
+                    <h3>
+
+                        ONLY SHOOT
+
+                    </h3>
+
+
+                    <div class="price">
+
+                        ₹400
+
+                    </div>
+
+
+                    <div class="per">
+
+                        PER VIDEO
+
+                    </div>
+
+
+                    <ul>
+
+                        <li>Professional Videography</li>
+
+                        <li>Creative Shots</li>
+
+                        <li>Gimbal / Mobile Shooting</li>
+
+                        <li>Raw Video Delivery</li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <div class="price-card featured">
+
+                    <h3>
+
+                        SHOOT + EDIT
+
+                    </h3>
+
+
+                    <div class="price">
+
+                        ₹700
+
+                    </div>
+
+
+                    <div class="per">
+
+                        PER VIDEO
+
+                    </div>
+
+
+                    <ul>
+
+                        <li>Professional Videography</li>
+
+                        <li>Cinematic Editing</li>
+
+                        <li>Color Adjustment</li>
+
+                        <li>Music & Beat Sync</li>
+
+                        <li>Ready-to-post Video</li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CONTACT
+        ===================================================== -->
+
+        <section class="section" id="contact">
+
+            <div class="section-label">
+
+                05 — CONTACT
+
+            </div>
+
+
+            <h2 class="section-title">
+
+                LET'S<br>
+
+                <span>CREATE.</span>
+
+            </h2>
+
+
+            <p class="section-text">
+
+                Have a reel, event, promotional video or any
+                creative idea? Let's turn it into something worth watching.
+
+            </p>
+
+
+            <div class="contact-box">
+
+                <h3>
+
+                    Ready to create?
+
+                </h3>
+
+
+                <p>
+
+                    Send your requirements on Instagram and
+                    let's discuss your shoot or editing project.
+
+                </p>
+
+
+                <div class="contact-details">
+
+    <a
+        href="mailto:sumitbhadane5@gmail.com"
+        class="contact-item"
+    >
+        <span class="contact-label">EMAIL :</span>
+        <span class="contact-value">
+            sumitbhadane5@gmail.com<br>
+        </span>
+    </a>
+
+
+    <a
+        href="tel:+917284078756"
+        class="contact-item"
+    >
+        <span class="contact-label">PHONE :</span>
+        <span class="contact-value">
+            +91 7284078756<br>
+        </span>
+    </a>
+
+    <a href="https://wa.me/917284078756" target="_blank" rel="noopener noreferrer" class="contact-item">
+        <span class="contact-label"></span>
+        <span class="contact-value">CHAT ON WHATSAPP →<br></span>
+    </a>
+    <a
+        href="https://instagram.com/smxt__09_"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-item"
+    >
+        <span class="contact-label">INSTAGRAM</span>
+        <span class="contact-value">
+            @smxt__09_ →
+        </span>
+    </a>
+
+</div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================= -->
+
+    <footer>
+
+        © <span id="currentYear"></span> SMXT CREATES
+
+        <br><br>
+
+        YOUR VISION. OUR FRAME.
+
+    </footer>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================= -->
+
+    <script>
+
+        /* =========================================================
+           DYNAMIC COPYRIGHT YEAR
+        ========================================================= */
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+
+        /* =========================================================
+           SMOOTH NAVIGATION
+        ========================================================= */
+
+        document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+
+            link.addEventListener("click", function(event) {
+
+                const targetId = this.getAttribute("href");
+
+                if (targetId === "#") {
+                    return;
+                }
+
+                const target = document.querySelector(targetId);
+
+                if (target) {
+
+                    event.preventDefault();
+
+                    target.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+
+                }
+
+            });
+
+        });
+
+
+        /* =========================================================
+           PROJECT CARD CLICK EFFECT
+        ========================================================= */
+
+        const projectCards =
+            document.querySelectorAll(".work-card");
+
+        projectCards.forEach(function(card) {
+
+            card.addEventListener("mouseenter", function() {
+
+                this.style.transition =
+                    "0.35s ease";
+
+            });
+
+        });
+
+
+        /* =========================================================
+           SIMPLE SCROLL REVEAL
+           SUBTLE — DOES NOT CHANGE DESIGN
+        ========================================================= */
+
+        const revealElements =
+            document.querySelectorAll(
+                ".section-label, .section-title, .section-text, .about-card, .work-card, .service, .price-card, .contact-box"
+            );
+
+
+        const observerOptions = {
+
+            threshold: 0.12
+
+        };
+
+
+        const revealObserver =
+            new IntersectionObserver(function(entries) {
+
+                entries.forEach(function(entry) {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("visible");
+
+                    }
+
+                });
+
+            }, observerOptions);
+
+
+        revealElements.forEach(function(element) {
+
+            revealObserver.observe(element);
+
+        });
+
+
+    </script>
+
+
+</body>
+
+</html>
