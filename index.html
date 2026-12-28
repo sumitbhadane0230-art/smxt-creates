@@ -36,6 +36,22 @@
     @media(max-width:700px){.portrait-frame{width:min(290px,72vw);}.portrait-frame img{height:112%!important;top:-6%!important}}
   </style>
 </head>
+  <script>
+document.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+});
+
+document.addEventListener("keydown", function(e) {
+    if (
+        e.key === "F12" ||
+        (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key.toUpperCase())) ||
+        (e.ctrlKey && e.key.toUpperCase() === "U")
+    ) {
+        e.preventDefault();
+        return false;
+    }
+});
+</script>
 <body>
   <div class="noise" aria-hidden="true"></div>
   <header class="navbar" id="top"><div class="container nav-inner">
